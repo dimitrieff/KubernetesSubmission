@@ -1,2 +1,2 @@
-# Log output app
+## Log output app
 Deploy with
