@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "kub_ex1", "kub_ex1\kub_ex1.csproj", "{D25448E6-C82D-477C-BFD4-E56E0528BFD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D25448E6-C82D-477C-BFD4-E56E0528BFD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D25448E6-C82D-477C-BFD4-E56E0528BFD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D25448E6-C82D-477C-BFD4-E56E0528BFD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D25448E6-C82D-477C-BFD4-E56E0528BFD4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C5F49EE6-5BB4-434A-87A1-C6CDD4CF4D1C}
+	EndGlobalSection
+EndGlobal
