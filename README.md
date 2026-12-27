@@ -8,6 +8,6 @@
  
   - [1.2.](https://github.com/dimitrieff/KubernetesSubmission/tree/main/the_project)
 
-  - [1.3.]
+  - [1.3.](https://github.com/dimitrieff/KubernetesSubmission/tree/main/log_output)
 
   - [1.4.]
