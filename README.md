@@ -10,4 +10,5 @@
 
   - [1.3.](https://github.com/dimitrieff/KubernetesSubmission/tree/main/log_output)
 
-  - [1.4.]
+  - [1.4.](https://github.com/dimitrieff/KubernetesSubmission/tree/main/the_project)
+
